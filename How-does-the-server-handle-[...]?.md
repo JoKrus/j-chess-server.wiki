@@ -12,7 +12,7 @@ Article 5 is where j-chess deviates a bit from the FIDE rules.
 
 During log in, each client has three tries to send a correct message. During that period, the client will receive an AcceptMessage if the Login is faulty or a LoginReply message if it is successful.
 
-During matches, if a client should transmit an illegal message, makes an illegal move or claims a draw when it was not allowed, the 'game'(not the complete match!) will be decided in favor of the opponent.
+During matches, if a client should transmit an illegal message, makes an illegal move or claims a draw when it was not allowed, the 'game' (not the complete match!) will be decided in favor of the opponent.
 
 
 # Important note!
