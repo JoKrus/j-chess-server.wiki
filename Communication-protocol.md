@@ -1,5 +1,11 @@
 ## How to communicate with the server?
 
+## General information to sending messages
+A message consists of 2 parts, a header that contains the length of the main content and the main content.
+So an xml that consists of 189 bytes will send first a signed integer (4 bytes that contain the length) and directly after that the xml encoded as utf-8.
+
+This should only be relevant to you if you plan to implement your own communication library and should find guidance in both, the java and python implementation.
+
 ### General overview
 The server provides an [xsd schema](https://github.com/JoKrus/j-chess-server/blob/master/src/main/resources/xsd/jChessMessage.xsd) that serves as base to communicate with it. Valid clients should be able to send and receive messages that are valid in context of this standard.
 
